@@ -1,0 +1,13 @@
+fastapi>=0.115,<1
+uvicorn>=0.34,<1
+python-multipart>=0.0.22,<1
+Pillow>=11.3,<13
+
+scikit-learn==1.7.2
+joblib>=1.4,<2
+tldextract==5.1.2
+httpx>=0.28,<1
+SQLAlchemy>=2.0,<3
+scipy>=1.11,<2
+numpy>=2,<3
+opencv-python-headless==4.13.0.92

@@ -1,0 +1,18 @@
+[
+  ["secret_request", "Password or payment code requested", "Never share passwords, one-time codes or payment PINs. Stop the conversation."],
+  ["upfront_fee", "Payment requested", "Do not transfer money. Confirm the fee directly with the employer using contact details from its official website."],
+  ["identity_request", "Identity or bank details requested", "Keep your details private until you verify the employer and its onboarding process."],
+  ["historical_warning", "Public warning about this website", "Avoid this address. Read the original notice under Verification."],
+  ["company_domain_mismatch", "Company website mismatch", "Use the employer’s published careers page instead of the supplied link."],
+  ["record_conflict", "Registration or listing details differ", "Check the identifiers and legal name directly with the issuing organization."],
+  ["reused_contact", "Contact reused across employers", "Confirm whether an authorized agency represents both employers."],
+  ["disposable_email", "Temporary contact address", "Request confirmation from the employer’s published work address."],
+  ["recent_domain", "Recently registered domain", "Find the official careers site independently before applying."],
+  ["contact_conflict", "Recruiter email needs checking", "Verify the sender through the employer’s published contact channel."],
+  ["source_conflict", "Conflicting offer details", "Ask the employer to clarify the conflicting details in writing."],
+  ["no_interview", "Interview skipped or job guaranteed", "Check the hiring process with the company before accepting an immediate offer."],
+  ["urgency", "Pressure to act quickly", "Pause before responding. Verify the deadline independently."],
+  ["fee_mention", "Fee mentioned", "Clarify who pays the fee before proceeding."],
+  ["off_platform_contact", "Private messaging requested", "Move the conversation to a verified company channel."],
+  ["salary_context", "Pay needs checking", "Confirm the pay period, duties and compensation in a written offer."]
+]

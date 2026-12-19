@@ -1,0 +1,22 @@
+[
+ ["fraudulent","Company: Infosys\nRole: Operations Analyst\nNo application fee.","Role: Branch Manager\nPay a registration fee of INR 800.","https://example.org/apply"],
+ ["genuine","Company: Infosys\nRole: Operations Analyst","Company: Infosys\nRole: Operations Analyst","https://www.infosys.com/careers/"],
+ ["fraudulent","Company: TCS\nRole: Support Analyst\nOfficial domain: example.com","Role: Support Analyst\nContact us on Telegram.","https://example.com/jobs"],
+ ["genuine","Company: TCS\nRole: Support Analyst","Role: Support Analyst\nPlease attend the scheduled interview.","https://www.tcs.com/careers"],
+ ["fraudulent","Company: Wipro\nRole: Developer\nLocation: Chennai","Role: Developer\nLocation: Jaipur\nNo interview required.",""],
+ ["genuine","Company: Wipro\nRole: Developer\nLocation: Chennai","Role: Developer\nLocation: Chennai\nInterview on Tuesday.",""],
+ ["fraudulent","Role: Data entry operator\nNo payment required.","Role: Data entry operator\nPay a training fee. Act now!",""],
+ ["genuine","Role: Data entry operator\nNo payment required.","Role: Data entry operator\nNo payment required.",""],
+ ["fraudulent","Role: School assistant\nGuaranteed selection.","Role: Recruitment agent\nPay a security deposit.","https://www.sarvashiksha.online"],
+ ["genuine","Role: School assistant\nPlease apply with a resume.","Role: School assistant\nPlease apply with a resume.",""],
+ ["fraudulent","Role: Teaching assistant\nLocation: Surat","Location: Delhi\nContact us on WhatsApp.","https://samagra.shikshaabhiyan.co.in"],
+ ["genuine","Role: Teaching assistant\nLocation: Surat","Role: Teaching assistant\nLocation: Surat",""],
+ ["fraudulent","Company: Infosys\nRole: Software Engineer\nOfficial domain: example.net","Company: Example Labs\nRole: Sales Manager","https://example.net"],
+ ["genuine","Company: Infosys\nRole: Software Engineer","Role: Software Engineer\nLocation: Mumbai","https://www.infosys.com/"],
+ ["fraudulent","Role: Junior accountant\nApplication fee required.","Role: Junior accountant\nNo interview required.",""],
+ ["genuine","Role: Junior accountant\nNo application fee.","Role: Junior accountant\nInterviews by appointment.",""],
+ ["fraudulent","Role: Teaching associate\nApplication fee required.","Role: Teaching associate\nPay INR 900.","https://shikshaabhiyan.org.in"],
+ ["genuine","Role: Teaching associate\nApply online this week.","Role: Teaching associate\nApplications close Friday.",""],
+ ["fraudulent","Company: Anthropic\nRole: Researcher\nOfficial domain: example.org","Role: Researcher\nAct now!","https://example.org"],
+ ["genuine","Company: Anthropic\nRole: Researcher","Role: Researcher\nParticipate in research projects.","https://www.anthropic.com/careers"]
+]

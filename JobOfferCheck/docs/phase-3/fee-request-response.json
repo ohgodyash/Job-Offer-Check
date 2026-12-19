@@ -1,0 +1,43 @@
+{
+  "analysis_status": "partial",
+  "risk_band": null,
+  "risk_score": 0.4665088026900932,
+  "score_kind": "text_model",
+  "evidence": [
+    {
+      "code": "upfront_fee",
+      "source": "screenshot",
+      "sources": [
+        "screenshot"
+      ],
+      "excerpt": "Pay a registration fee of INR 500.",
+      "observed_value": null,
+      "explanation": "The offer mentions a hiring-related fee or requests payment."
+    }
+  ],
+  "extracted_entities": {
+    "rupee_amounts": [
+      "INR 500"
+    ]
+  },
+  "checks": [
+    {
+      "code": "text_analysis",
+      "label": "Text analysis",
+      "status": "scored",
+      "detail": "Text falls below the fraud screening threshold."
+    },
+    {
+      "code": "screenshot_ocr",
+      "label": "Screenshot analysis",
+      "status": "read",
+      "detail": "Read screenshot text with local English OCR."
+    },
+    {
+      "code": "url_verification",
+      "label": "URL verification",
+      "status": "not_applicable",
+      "detail": "No input supplied for this check."
+    }
+  ]
+}

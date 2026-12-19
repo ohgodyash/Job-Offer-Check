@@ -1,0 +1,20 @@
+Hi Yash, this is [PER:Priya Sharma] from [ORG:ABC Technologies]. We have shortlisted you for a [JOB:Software Developer] position in [LOC:Pune].
+[ORG:Cedar Finance] is seeking a [JOB:Risk Analyst] for its [LOC:Surat] office.
+My name is [PER:Nikhil Desai], a recruiter with [ORG:Teal Works].
+The hiring manager [PER:Sana Khan] will meet you in [LOC:Nagpur].
+We are recruiting a [JOB:Sales Associate] in [LOC:Indore].
+Join our [LOC:Kochi] team as a [JOB:Frontend Engineer].
+Please speak to [PER:Anita Roy] at [ORG:Solar Apps] about your application.
+[ORG:Lotus Motors] is hiring a [JOB:Design Engineer] in [LOC:Jaipur].
+I'm [PER:Zara Ali] and I work for [ORG:Summit Energy].
+Our [LOC:Bhopal] office needs a [JOB:Technical Lead].
+For this position, contact [PER:Ravi Mehta] from [ORG:Cloud River].
+Job opening for a [JOB:Junior Accountant] based in [LOC:Ahmedabad].
+Apply to [ORG:Banyan Research] for the [JOB:Lab Assistant] role.
+We have an opening at [ORG:Coral Networks] for [JOB:Network Engineer].
+Hello, I am [PER:Kiran Kulkarni] from [ORG:Spring Analytics].
+We selected you for a [JOB:Data Scientist] position in [LOC:Lucknow].
+You can start on Tuesday morning.
+Dear student, please confirm your availability.
+Transfer the money before joining.
+Our team works from home.

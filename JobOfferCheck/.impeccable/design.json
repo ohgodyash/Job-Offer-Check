@@ -1,0 +1,337 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-17T14:38:39.123729+00:00",
+  "title": "Design System: Job Offer Check",
+  "extensions": {
+    "colorMeta": {
+      "page": {
+        "role": "neutral",
+        "displayName": "Cloud",
+        "canonical": "#f4f7fb",
+        "tonalRamp": [
+          "#192434",
+          "#273e5e",
+          "#345889",
+          "#4375b7",
+          "#6e95c9",
+          "#9db6d7",
+          "#c7d4e5",
+          "#eff2f6"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#262626",
+          "#424242",
+          "#5e5e5e",
+          "#7d7d7d",
+          "#9c9c9c",
+          "#bababa",
+          "#d6d6d6",
+          "#f2f2f2"
+        ]
+      },
+      "field": {
+        "role": "neutral",
+        "displayName": "Ice",
+        "canonical": "#fbfcff",
+        "tonalRamp": [
+          "#091844",
+          "#07257d",
+          "#0331ba",
+          "#003efa",
+          "#3a6bfd",
+          "#7c9bf8",
+          "#b6c6f6",
+          "#eaeefa"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Navy",
+        "canonical": "#14243e",
+        "tonalRamp": [
+          "#172335",
+          "#243b61",
+          "#30538d",
+          "#3d6ebd",
+          "#6a90cd",
+          "#9ab3da",
+          "#c6d2e7",
+          "#eef1f6"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Slate",
+        "canonical": "#51637d",
+        "tonalRamp": [
+          "#20252d",
+          "#36404f",
+          "#4b5b72",
+          "#627898",
+          "#8798b0",
+          "#adb8c7",
+          "#cfd5dd",
+          "#f1f2f4"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Mist",
+        "canonical": "#dce3ef",
+        "tonalRamp": [
+          "#1b2331",
+          "#2c3d58",
+          "#3c5580",
+          "#4e71ab",
+          "#7792c0",
+          "#a3b4d1",
+          "#cad3e2",
+          "#eff1f5"
+        ]
+      },
+      "edge": {
+        "role": "neutral",
+        "displayName": "Steel",
+        "canonical": "#79879c",
+        "tonalRamp": [
+          "#22252b",
+          "#39414b",
+          "#515c6c",
+          "#6a7990",
+          "#8d99aa",
+          "#b1b8c3",
+          "#d1d5db",
+          "#f1f2f3"
+        ]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "Royal blue",
+        "canonical": "#124fc2",
+        "tonalRamp": [
+          "#0e1f3f",
+          "#113373",
+          "#1347aa",
+          "#155de5",
+          "#4b83ec",
+          "#87aaee",
+          "#bccef1",
+          "#ecf0f9"
+        ]
+      },
+      "wash": {
+        "role": "primary",
+        "displayName": "Pale blue",
+        "canonical": "#e7efff",
+        "tonalRamp": [
+          "#091c44",
+          "#072f7d",
+          "#0340ba",
+          "#0053fa",
+          "#3a7bfd",
+          "#7ca6f8",
+          "#b6ccf6",
+          "#eaf0fa"
+        ]
+      },
+      "cta": {
+        "role": "primary",
+        "displayName": "Cobalt",
+        "canonical": "#1555d4",
+        "tonalRamp": [
+          "#0e1e3e",
+          "#123273",
+          "#1346a9",
+          "#175be3",
+          "#4c81eb",
+          "#87a9ed",
+          "#bccef0",
+          "#ecf0f9"
+        ]
+      },
+      "danger": {
+        "role": "semantic",
+        "displayName": "Crimson",
+        "canonical": "#ad2734",
+        "tonalRamp": [
+          "#391417",
+          "#681d24",
+          "#982530",
+          "#cc2e3d",
+          "#d95e6a",
+          "#e1939b",
+          "#eac2c6",
+          "#f7edee"
+        ]
+      },
+      "warn": {
+        "role": "semantic",
+        "displayName": "Amber",
+        "canonical": "#8d480b",
+        "tonalRamp": [
+          "#3f250d",
+          "#753f10",
+          "#ac5a10",
+          "#e87612",
+          "#ef9648",
+          "#efb785",
+          "#f1d5bb",
+          "#f9f2ec"
+        ]
+      },
+      "good": {
+        "role": "semantic",
+        "displayName": "Teal",
+        "canonical": "#096a53",
+        "tonalRamp": [
+          "#0d3f33",
+          "#10745c",
+          "#11ab87",
+          "#14e6b4",
+          "#4aeec7",
+          "#86eed6",
+          "#bbf1e4",
+          "#ecf9f6"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Page headings"
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading and typing"
+      }
+    },
+    "shadows": [
+      {
+        "name": "sheet",
+        "value": "0 4px 14px #14243e08, 0 1px 2px #14243e04",
+        "purpose": "Light work surfaces"
+      },
+      {
+        "name": "sheet-dark",
+        "value": "0 4px 14px #0001",
+        "purpose": "Dark work surfaces"
+      }
+    ],
+    "motion": [
+      {
+        "name": "button",
+        "value": "background-color 0.14s, color 0.14s",
+        "purpose": "Pointer feedback"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact-desktop",
+        "value": "1030px"
+      },
+      {
+        "name": "narrow-desktop",
+        "value": "900px"
+      },
+      {
+        "name": "tablet",
+        "value": "820px"
+      },
+      {
+        "name": "mobile",
+        "value": "640px"
+      },
+      {
+        "name": "compact-mobile",
+        "value": "420px"
+      },
+      {
+        "name": "small-mobile",
+        "value": "360px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Submit",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Check offer",
+      "html": "<button class=\"ds-button-primary\">Check offer</button>",
+      "css": ".ds-button-primary{font:16px/1.5 -apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Arial,sans-serif;color:var(--ink,#14243e);font-weight:600;border:0;border-radius:10px;cursor:pointer;background:var(--cta,#1555d4);color:white;padding:10px 22px;min-height:44px}.ds-button-primary:hover{background:#0b45b7}.ds-button-primary:focus-visible{outline:3px solid var(--accent,#124fc2);outline-offset:3px}.ds-button-primary:active{box-shadow:inset 0 0 0 2px currentColor}"
+    },
+    {
+      "name": "Report action",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Export JSON",
+      "html": "<button class=\"ds-button-secondary\">Export JSON</button>",
+      "css": ".ds-button-secondary{font:16px/1.5 -apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Arial,sans-serif;color:var(--ink,#14243e);font-weight:600;border:0;border-radius:10px;cursor:pointer;background:var(--wash,#e7efff);color:var(--accent,#124fc2);padding:8px 14px;min-height:44px}.ds-button-secondary:hover{color:var(--accent,#124fc2)}.ds-button-secondary:focus-visible{outline:3px solid var(--accent,#124fc2);outline-offset:3px}.ds-button-secondary:active{box-shadow:inset 0 0 0 2px currentColor}"
+    },
+    {
+      "name": "Offer or message",
+      "kind": "input",
+      "refersTo": "message",
+      "description": "Plain text from the user.",
+      "html": "<textarea class=\"ds-message\" aria-label=\"Offer or message\" placeholder=\"Paste a job ad or a message from a recruiter…\"></textarea>",
+      "css": ".ds-message{font:16px/1.5 -apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Arial,sans-serif;color:var(--ink,#14243e);padding:14px 16px;width:100%;box-sizing:border-box;min-height:154px;background:var(--field,#fbfcff);border:1px solid var(--edge,#79879c);border-radius:11px}.ds-message:hover{border-color:var(--accent,#124fc2)}.ds-message:focus-visible{outline:3px solid var(--accent,#124fc2);outline-offset:3px}.ds-message:active{box-shadow:inset 0 0 0 2px currentColor}"
+    },
+    {
+      "name": "Selected view",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "Current section in the header.",
+      "html": "<button class=\"ds-navigation\" aria-pressed=\"true\">Checker</button>",
+      "css": ".ds-navigation{font:16px/1.5 -apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Arial,sans-serif;color:var(--ink,#14243e);min-height:74px;border:none;background:transparent;font-weight:600;color:var(--accent,#124fc2);border-bottom:3px solid currentColor;cursor:pointer}.ds-navigation:hover{color:var(--accent,#124fc2)}.ds-navigation:focus-visible{outline:3px solid var(--accent,#124fc2);outline-offset:3px}.ds-navigation:active{box-shadow:inset 0 0 0 2px currentColor}"
+    },
+    {
+      "name": "Matched field",
+      "kind": "custom",
+      "refersTo": "status-match",
+      "description": "A single verified field.",
+      "html": "<span class=\"ds-status-match\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" aria-hidden=\"true\"><path d=\"M5 12l4 4L19 6\"/></svg>Matched</span>",
+      "css": ".ds-status-match{font:16px/1.5 -apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Arial,sans-serif;color:var(--ink,#14243e);display:inline-flex;align-items:center;gap:5px;color:var(--good,#096a53);font-size:14px;font-weight:600}"
+    },
+    {
+      "name": "Verification",
+      "kind": "card",
+      "refersTo": "sheet",
+      "description": "Container for related checks.",
+      "html": "<section class=\"ds-sheet\"><strong>Verification</strong></section>",
+      "css": ".ds-sheet{font:16px/1.5 -apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Arial,sans-serif;color:var(--ink,#14243e);padding:28px;border-radius:20px;border:1px solid var(--line,#dce3ef);background:var(--surface,#fff);box-shadow:0 4px 14px #14243e08,0 1px 2px #14243e04}"
+    },
+    {
+      "name": "Supporting evidence",
+      "kind": "custom",
+      "refersTo": "disclosure",
+      "description": "Details opened on demand.",
+      "html": "<details class=\"ds-disclosure\"><summary style=\"padding:12px 0;cursor:pointer;font-weight:600\">Why this was flagged</summary>The message requests a registration fee.</details>",
+      "css": ".ds-disclosure{font:16px/1.5 -apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Arial,sans-serif;color:var(--ink,#14243e);border-top:1px solid var(--line,#dce3ef)}.ds-disclosure summary:hover{color:var(--accent,#124fc2)}.ds-disclosure summary:focus-visible{outline:3px solid var(--accent,#124fc2);outline-offset:3px}.ds-disclosure summary:active{box-shadow:inset 0 0 0 2px currentColor}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The verification desk",
+    "overview": "A job seeker should be able to paste an offer, check it and identify the next safe action on a small phone. Keep the message field prominent. Place sample offers alongside the form when space permits.\n\nShow the most urgent request first. Keep the quoted evidence close to the advice and show which parts of the offer the checker could verify. Use Indian English, rupees for local examples and India Standard Time for saved records.",
+    "keyCharacteristics": [
+      "One primary action per form.",
+      "Evidence beside the advice it supports.",
+      "Explicit consent for saving and sharing."
+    ],
+    "rules": [],
+    "dos": [
+      "Do distinguish a recorded listing from a current vacancy. Pair each match with the specific field it covers.",
+      "Do protect the original draft when loading examples and leave saving off by default.",
+      "Do test both colour modes, keyboard navigation, long messages, rejected files, unavailable checks and print output when changing shared controls."
+    ],
+    "donts": [
+      "Don't describe screening points as a probability or guarantee that an offer is genuine.",
+      "Don't include original messages or contact details in the redacted JSON export. Explain the full printout includes them.",
+      "Don't show review or sharing controls unless the API enables them."
+    ]
+  }
+}

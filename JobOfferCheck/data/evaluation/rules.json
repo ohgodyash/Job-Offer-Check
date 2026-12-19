@@ -1,0 +1,8 @@
+{
+ "upfront_fee":[["Pay a processing fee of Rs. 350.","Transfer INR 499 to begin onboarding.","A security deposit must be paid before joining.","Kindly wire five hundred rupees to unlock your placement."],["There is no application fee.","Never pay a training fee.","Your processing fee is waived.","The annual pay is INR 450000."]],
+ "secret_request":[["Send the OTP.","Please provide your password for verification.","Tell us your UPI PIN.","Reply with the one-time password."],["Never send your OTP.","Reset your password yourself.","Keep your PIN secret.","Please enter your application ID."]],
+ "identity_request":[["Submit your PAN card.","Provide your Aadhaar details.","Upload your passport.","Mail us your bank details."],["A passport is optional.","Never share bank details.","We do not request Aadhaar.","Show your project portfolio."]],
+ "no_interview":[["No interview required.","You have been selected without an interview.","Guaranteed placement for graduates.","We will skip all interviews."],["Your interview is on Monday.","Selection is not guaranteed.","Prepare for two interviews.","No job is guaranteed."]],
+ "off_platform_contact":[["Contact us via WhatsApp.","Join our Telegram group.","Message the team on Signal.","DM me on WhatsApp."],["Read our WhatsApp policy.","The position covers signal processing.","Do not contact recruiters via Telegram.","Use our careers portal."]],
+ "urgency":[["Act now!","Pay within 10 minutes.","Accept the offer immediately.","Confirm by noon or the role is gone."],["Work 8 hours a day.","Applications close in June.","The role is available immediately.","Never pay immediately."]]
+}

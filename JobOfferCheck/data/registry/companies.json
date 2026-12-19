@@ -1,0 +1,336 @@
+[
+  {
+    "name": "Anthropic",
+    "aliases": [
+      "Anthropic PBC"
+    ],
+    "official_domains": [
+      "anthropic.com"
+    ],
+    "careers_url": "https://www.anthropic.com/careers/jobs",
+    "source_url": "https://www.anthropic.com/careers/jobs",
+    "date_checked": "2026-12-08",
+    "greenhouse_board": "anthropic",
+    "provider_hosts": [
+      "job-boards.greenhouse.io"
+    ]
+  },
+  {
+    "name": "Cloudflare",
+    "aliases": [
+      "Cloudflare Inc"
+    ],
+    "official_domains": [
+      "cloudflare.com"
+    ],
+    "careers_url": "https://www.cloudflare.com/careers/jobs/",
+    "source_url": "https://www.cloudflare.com/careers/jobs/",
+    "date_checked": "2026-12-08",
+    "greenhouse_board": "cloudflare",
+    "provider_hosts": [
+      "job-boards.greenhouse.io"
+    ],
+    "board_source": "https://job-boards.greenhouse.io/cloudflare"
+  },
+  {
+    "name": "MongoDB",
+    "aliases": [
+      "MongoDB Inc"
+    ],
+    "official_domains": [
+      "mongodb.com"
+    ],
+    "careers_url": "https://www.mongodb.com/company/careers/see-jobs",
+    "source_url": "https://www.mongodb.com/company/careers/see-jobs",
+    "date_checked": "2026-12-08",
+    "greenhouse_board": null,
+    "provider_hosts": []
+  },
+  {
+    "name": "GitLab",
+    "aliases": [
+      "GitLab Inc"
+    ],
+    "official_domains": [
+      "gitlab.com"
+    ],
+    "careers_url": "https://about.gitlab.com/jobs/",
+    "source_url": "https://about.gitlab.com/jobs/",
+    "date_checked": "2026-12-08",
+    "greenhouse_board": "gitlab",
+    "provider_hosts": [
+      "job-boards.greenhouse.io"
+    ],
+    "board_source": "https://job-boards.greenhouse.io/gitlab"
+  },
+  {
+    "name": "Atlassian",
+    "aliases": [
+      "Atlassian Corporation"
+    ],
+    "official_domains": [
+      "atlassian.com"
+    ],
+    "careers_url": "https://www.atlassian.com/company/careers",
+    "source_url": "https://www.atlassian.com/company/careers",
+    "date_checked": "2026-12-08",
+    "greenhouse_board": null,
+    "provider_hosts": []
+  },
+  {
+    "name": "TCS",
+    "aliases": [
+      "Tata Consultancy Services",
+      "Tata Consultancy Services Limited"
+    ],
+    "official_domains": [
+      "tcs.com"
+    ],
+    "careers_url": "https://www.tcs.com/careers/india/recruitment-fraud-alert",
+    "source_url": "https://www.tcs.com/careers/india/recruitment-fraud-alert",
+    "date_checked": "2026-12-17",
+    "greenhouse_board": null,
+    "provider_hosts": [],
+    "contacts": [
+      "careers@tcs.com"
+    ],
+    "hiring_hosts": [
+      "ibegin.tcsapps.com"
+    ],
+    "hiring_source": "https://www.tcs.com/careers/india/rebegin-job-codes",
+    "cin": "L22210MH1995PLC084781"
+  },
+  {
+    "name": "Infosys",
+    "aliases": [
+      "Infosys Limited",
+      "Infosys Ltd"
+    ],
+    "official_domains": [
+      "infosys.com"
+    ],
+    "careers_url": "https://www.infosys.com/careers/apply/recruitment-fraud-alert.html",
+    "source_url": "https://www.infosys.com/careers/apply/recruitment-fraud-alert.html",
+    "date_checked": "2026-12-17",
+    "greenhouse_board": null,
+    "provider_hosts": [],
+    "contacts": [],
+    "cin": "L85110KA1981PLC013115"
+  },
+  {
+    "name": "Wipro",
+    "aliases": [
+      "Wipro Limited",
+      "Wipro Ltd"
+    ],
+    "official_domains": [
+      "wipro.com"
+    ],
+    "careers_url": "https://careers.wipro.com/content/Fraud-Awareness/?locale=en_US",
+    "source_url": "https://careers.wipro.com/content/Fraud-Awareness/?locale=en_US",
+    "date_checked": "2026-12-17",
+    "greenhouse_board": null,
+    "provider_hosts": [],
+    "contacts": [
+      "helpdesk.recruitment@wipro.com"
+    ],
+    "cin": "L32102KA1945PLC020800"
+  },
+  {
+    "name": "Accenture",
+    "aliases": [
+      "Accenture India"
+    ],
+    "official_domains": [
+      "accenture.com"
+    ],
+    "careers_url": "https://www.accenture.com/in-en/careers/support/important-notice",
+    "source_url": "https://www.accenture.com/in-en/careers/support/important-notice",
+    "date_checked": "2026-12-17",
+    "greenhouse_board": null,
+    "provider_hosts": [],
+    "contacts": [
+      "india.fc.check@accenture.com"
+    ]
+  },
+  {
+    "name": "HCLTech",
+    "aliases": [
+      "HCL Technologies",
+      "HCL Technologies Limited"
+    ],
+    "official_domains": [
+      "hcltech.com"
+    ],
+    "careers_url": "https://freshers.hcltech.com/application-form/",
+    "source_url": "https://freshers.hcltech.com/application-form/",
+    "date_checked": "2026-12-17",
+    "greenhouse_board": null,
+    "provider_hosts": [],
+    "contacts": [],
+    "cin": "L74140DL1991PLC046369"
+  },
+  {
+    "name": "Capgemini",
+    "aliases": [
+      "Capgemini India"
+    ],
+    "official_domains": [
+      "capgemini.com"
+    ],
+    "careers_url": "https://www.capgemini.com/in-en/fraud-alert/",
+    "source_url": "https://www.capgemini.com/in-en/fraud-alert/",
+    "date_checked": "2026-12-17",
+    "greenhouse_board": null,
+    "provider_hosts": [],
+    "contacts": []
+  },
+  {
+    "name": "Tech Mahindra",
+    "aliases": [
+      "Tech Mahindra Limited"
+    ],
+    "official_domains": [
+      "techmahindra.com"
+    ],
+    "careers_url": "https://careers.techmahindra.com/images/BPS_Fraud/Recruitment_Fraud.pdf",
+    "source_url": "https://careers.techmahindra.com/images/BPS_Fraud/Recruitment_Fraud.pdf",
+    "date_checked": "2026-12-17",
+    "greenhouse_board": null,
+    "provider_hosts": [],
+    "contacts": [],
+    "cin": "L64200MH1986PLC041370"
+  },
+  {
+    "name": "Cognizant",
+    "aliases": [
+      "Cognizant Technology Solutions"
+    ],
+    "official_domains": [
+      "cognizant.com"
+    ],
+    "careers_url": "https://careers.cognizant.com/india-en/notices/",
+    "source_url": "https://careers.cognizant.com/india-en/notices/",
+    "date_checked": "2026-12-17",
+    "greenhouse_board": null,
+    "provider_hosts": [],
+    "contacts": []
+  },
+  {
+    "name": "CRED",
+    "aliases": [],
+    "official_domains": [
+      "cred.club"
+    ],
+    "source_url": "https://careers.cred.club/",
+    "careers_url": "https://careers.cred.club/",
+    "date_checked": "2026-12-18",
+    "provider_hosts": [
+      "jobs.lever.co"
+    ],
+    "greenhouse_board": "",
+    "lever_board": "cred",
+    "board_source": "https://jobs.lever.co/cred"
+  },
+  {
+    "name": "Meesho",
+    "aliases": [
+      "Meesho Limited"
+    ],
+    "official_domains": [
+      "meesho.io"
+    ],
+    "source_url": "https://www.meesho.io/jobs",
+    "careers_url": "https://www.meesho.io/jobs",
+    "date_checked": "2026-12-18",
+    "provider_hosts": [
+      "jobs.lever.co"
+    ],
+    "greenhouse_board": "",
+    "cin": "U74900KA2015PLC082263",
+    "lever_board": "meesho",
+    "board_source": "https://jobs.lever.co/meesho"
+  },
+  {
+    "name": "Zeta",
+    "aliases": [],
+    "official_domains": [
+      "zeta.tech"
+    ],
+    "source_url": "https://www.zeta.tech/in/careers/",
+    "careers_url": "https://www.zeta.tech/in/careers/",
+    "date_checked": "2026-12-18",
+    "provider_hosts": [
+      "jobs.lever.co"
+    ],
+    "greenhouse_board": "",
+    "lever_board": "zeta",
+    "board_source": "https://jobs.lever.co/zeta"
+  },
+  {
+    "name": "Freshworks",
+    "aliases": [
+      "Freshworks Inc"
+    ],
+    "official_domains": [
+      "freshworks.com"
+    ],
+    "source_url": "https://www.freshworks.com/company/careers/",
+    "careers_url": "https://www.freshworks.com/company/careers/",
+    "date_checked": "2026-12-18",
+    "provider_hosts": [
+      "jobs.smartrecruiters.com"
+    ],
+    "greenhouse_board": "",
+    "smart_board": "Freshworks",
+    "board_source": "https://jobs.smartrecruiters.com/Freshworks"
+  },
+  {
+    "name": "Bosch Group",
+    "aliases": [
+      "Bosch"
+    ],
+    "official_domains": [
+      "bosch.com"
+    ],
+    "source_url": "https://www.bosch.com/careers/",
+    "careers_url": "https://www.bosch.com/careers/",
+    "date_checked": "2026-12-18",
+    "provider_hosts": [
+      "jobs.smartrecruiters.com"
+    ],
+    "greenhouse_board": "",
+    "smart_board": "BoschGroup",
+    "board_source": "https://jobs.smartrecruiters.com/BoschGroup"
+  },
+  {
+    "name": "Virginia Tech",
+    "aliases": [
+      "Virginia Polytechnic Institute and State University"
+    ],
+    "official_domains": [
+      "vt.edu"
+    ],
+    "source_url": "https://www.hr.vt.edu/talent_acquisition/team.html",
+    "careers_url": "https://jobs.vt.edu/",
+    "date_checked": "2026-12-18",
+    "provider_hosts": [],
+    "greenhouse_board": ""
+  },
+  {
+    "name": "Children’s Mercy Kansas City",
+    "aliases": [
+      "Children's Mercy Kansas City",
+      "Children's Mercy",
+      "Children’s Mercy"
+    ],
+    "official_domains": [
+      "cmh.edu"
+    ],
+    "source_url": "https://www.cmh.edu/careers/meet-our-talent-recruitment-team/",
+    "careers_url": "https://www.cmh.edu/careers/",
+    "date_checked": "2026-12-18",
+    "provider_hosts": [],
+    "greenhouse_board": ""
+  }
+]

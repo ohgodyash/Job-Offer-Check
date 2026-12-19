@@ -1,0 +1,514 @@
+{
+  "ner": {
+    "sentences": 20,
+    "scores": {
+      "ORG": {
+        "tp": 6,
+        "fp": 1,
+        "fn": 4,
+        "precision": 0.8571428571428571,
+        "recall": 0.6,
+        "f1": 0.7058823529411765
+      },
+      "PER": {
+        "tp": 4,
+        "fp": 2,
+        "fn": 3,
+        "precision": 0.6666666666666666,
+        "recall": 0.5714285714285714,
+        "f1": 0.6153846153846154
+      },
+      "JOB": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1": 0.9473684210526315
+      },
+      "LOC": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1": 0.8
+      },
+      "overall": {
+        "tp": 25,
+        "fp": 3,
+        "fn": 11,
+        "precision": 0.8928571428571429,
+        "recall": 0.6944444444444444,
+        "f1": 0.78125
+      }
+    }
+  },
+  "rules": {
+    "overall": {
+      "n": 48,
+      "tn": 24,
+      "tp": 18,
+      "fp": 0,
+      "fn": 6,
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571428571428571,
+      "accuracy": 0.875,
+      "fpr": 0.0
+    },
+    "by_code": {
+      "upfront_fee": {
+        "n": 8,
+        "tn": 4,
+        "tp": 3,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571428571428571,
+        "accuracy": 0.875,
+        "fpr": 0.0
+      },
+      "secret_request": {
+        "n": 8,
+        "tn": 4,
+        "tp": 3,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571428571428571,
+        "accuracy": 0.875,
+        "fpr": 0.0
+      },
+      "identity_request": {
+        "n": 8,
+        "tn": 4,
+        "tp": 3,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571428571428571,
+        "accuracy": 0.875,
+        "fpr": 0.0
+      },
+      "no_interview": {
+        "n": 8,
+        "tn": 4,
+        "tp": 3,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571428571428571,
+        "accuracy": 0.875,
+        "fpr": 0.0
+      },
+      "off_platform_contact": {
+        "n": 8,
+        "tn": 4,
+        "tp": 3,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571428571428571,
+        "accuracy": 0.875,
+        "fpr": 0.0
+      },
+      "urgency": {
+        "n": 8,
+        "tn": 4,
+        "tp": 3,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571428571428571,
+        "accuracy": 0.875,
+        "fpr": 0.0
+      }
+    }
+  },
+  "checks": {
+    "company": {
+      "n": 60,
+      "accuracy": 1.0,
+      "matrix": {
+        "matched": {
+          "matched": 20
+        },
+        "mismatch": {
+          "mismatch": 20
+        },
+        "unverified": {
+          "unverified": 20
+        }
+      }
+    },
+    "recruiter": {
+      "n": 48,
+      "accuracy": 1.0,
+      "matrix": {
+        "matched": {
+          "matched": 16
+        },
+        "mismatch": {
+          "mismatch": 16
+        },
+        "unverified": {
+          "unverified": 16
+        }
+      }
+    }
+  },
+  "ocr": {
+    "n": 10,
+    "cer": 0.006647673314339981,
+    "wer": 0.027450980392156862,
+    "counts": {
+      "chars": 3159,
+      "words": 510,
+      "char_edits": 21,
+      "word_edits": 14
+    },
+    "by_image": {
+      "jb3_20": {
+        "chars": 197,
+        "words": 34,
+        "char_edits": 0,
+        "word_edits": 0
+      },
+      "jb3_32": {
+        "chars": 317,
+        "words": 59,
+        "char_edits": 3,
+        "word_edits": 1
+      },
+      "jb3_13": {
+        "chars": 383,
+        "words": 54,
+        "char_edits": 0,
+        "word_edits": 0
+      },
+      "jb4_80": {
+        "chars": 118,
+        "words": 16,
+        "char_edits": 1,
+        "word_edits": 1
+      },
+      "jb4_31": {
+        "chars": 327,
+        "words": 57,
+        "char_edits": 14,
+        "word_edits": 10
+      },
+      "jb3_33": {
+        "chars": 323,
+        "words": 50,
+        "char_edits": 0,
+        "word_edits": 0
+      },
+      "jb3_9": {
+        "chars": 332,
+        "words": 51,
+        "char_edits": 0,
+        "word_edits": 0
+      },
+      "campus-research-15_1": {
+        "chars": 504,
+        "words": 75,
+        "char_edits": 2,
+        "word_edits": 1
+      },
+      "jb3_5": {
+        "chars": 391,
+        "words": 64,
+        "char_edits": 1,
+        "word_edits": 1
+      },
+      "jb3_3": {
+        "chars": 267,
+        "words": 50,
+        "char_edits": 0,
+        "word_edits": 0
+      }
+    }
+  },
+  "cross": {
+    "clean": {
+      "overall": {
+        "n": 40,
+        "tn": 20,
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "accuracy": 1.0,
+        "fpr": 0.0
+      },
+      "by_field": {
+        "Company": {
+          "n": 4,
+          "tn": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "accuracy": 1.0,
+          "fpr": 0.0
+        },
+        "Location": {
+          "n": 4,
+          "tn": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "accuracy": 1.0,
+          "fpr": 0.0
+        },
+        "Role": {
+          "n": 4,
+          "tn": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "accuracy": 1.0,
+          "fpr": 0.0
+        },
+        "Recruiter": {
+          "n": 4,
+          "tn": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "accuracy": 1.0,
+          "fpr": 0.0
+        },
+        "Job ID": {
+          "n": 4,
+          "tn": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "accuracy": 1.0,
+          "fpr": 0.0
+        },
+        "Salary": {
+          "n": 4,
+          "tn": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "accuracy": 1.0,
+          "fpr": 0.0
+        },
+        "Contact": {
+          "n": 4,
+          "tn": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "accuracy": 1.0,
+          "fpr": 0.0
+        },
+        "Phone": {
+          "n": 4,
+          "tn": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "accuracy": 1.0,
+          "fpr": 0.0
+        },
+        "Official domain": {
+          "n": 4,
+          "tn": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "accuracy": 1.0,
+          "fpr": 0.0
+        },
+        "Application URL": {
+          "n": 4,
+          "tn": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "accuracy": 1.0,
+          "fpr": 0.0
+        }
+      }
+    },
+    "with_ocr": {
+      "overall": {
+        "n": 40,
+        "tn": 20,
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "accuracy": 1.0,
+        "fpr": 0.0
+      },
+      "by_field": {
+        "Company": {
+          "n": 4,
+          "tn": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "accuracy": 1.0,
+          "fpr": 0.0
+        },
+        "Location": {
+          "n": 4,
+          "tn": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "accuracy": 1.0,
+          "fpr": 0.0
+        },
+        "Role": {
+          "n": 4,
+          "tn": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "accuracy": 1.0,
+          "fpr": 0.0
+        },
+        "Recruiter": {
+          "n": 4,
+          "tn": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "accuracy": 1.0,
+          "fpr": 0.0
+        },
+        "Job ID": {
+          "n": 4,
+          "tn": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "accuracy": 1.0,
+          "fpr": 0.0
+        },
+        "Salary": {
+          "n": 4,
+          "tn": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "accuracy": 1.0,
+          "fpr": 0.0
+        },
+        "Contact": {
+          "n": 4,
+          "tn": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "accuracy": 1.0,
+          "fpr": 0.0
+        },
+        "Phone": {
+          "n": 4,
+          "tn": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "accuracy": 1.0,
+          "fpr": 0.0
+        },
+        "Official domain": {
+          "n": 4,
+          "tn": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "accuracy": 1.0,
+          "fpr": 0.0
+        },
+        "Application URL": {
+          "n": 4,
+          "tn": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "accuracy": 1.0,
+          "fpr": 0.0
+        }
+      }
+    }
+  }
+}
